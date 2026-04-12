@@ -199,7 +199,8 @@ NVIDIA Blueprints package the stack into reusable, domain-oriented workflows.
 
 ### Other NVIDIA Blueprints
 
-- [NVIDIA Blueprints Overview](https://blogs.nvidia.com/blog/nim-agent-blueprints/) — From NIM Agent Blueprints to the current Blueprints umbrella (historical entry; a more current Blueprints landing page may supersede this)
+- [NVIDIA Omniverse Blueprints GitHub](https://github.com/NVIDIA-Omniverse-blueprints) — Open-source physical-simulation blueprints (DSX and more)
+- [NVIDIA AI Blueprints GitHub](https://github.com/NVIDIA-AI-Blueprints) — Open-source AI/agentic blueprints (RAG, digital human, drug discovery, retail, and more)
 - *Contributions welcome — see [Contributing](#contributing)*
 
 ---
