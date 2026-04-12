@@ -1,0 +1,33 @@
+name: "Broken or Outdated Link"
+description: Report a broken or outdated link
+title: "[Fix]: "
+labels: ["broken-link"]
+body:
+  - type: input
+    id: broken-url
+    attributes:
+      label: Broken or Outdated URL
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Section in README
+      placeholder: "e.g., Layer 2 > Warp"
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Suggested Replacement URL (if known)
+      placeholder: "https://..."
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Context
+      placeholder: "e.g., This page was moved to a new documentation site"
+    validations:
+      required: false
