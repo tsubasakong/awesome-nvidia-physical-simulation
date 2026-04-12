@@ -1,36 +1,52 @@
-<svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+<svg viewBox="0 0 800 530" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
   <defs>
     <linearGradient id="g5" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#76b900"/><stop offset="100%" stop-color="#5a8f00"/></linearGradient>
     <linearGradient id="g4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1a8cff"/><stop offset="100%" stop-color="#0066cc"/></linearGradient>
     <linearGradient id="g3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7b2ff7"/><stop offset="100%" stop-color="#5f1bc7"/></linearGradient>
     <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#ff6600"/><stop offset="100%" stop-color="#cc5200"/></linearGradient>
     <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#00b4d8"/><stop offset="100%" stop-color="#0096b7"/></linearGradient>
-    <filter id="shadow"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.15"/></filter>
   </defs>
-  <text x="400" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#333">NVIDIA Physical-Simulation Infrastructure — Layered Architecture</text>
-  <rect x="40" y="50" width="720" height="60" rx="8" fill="url(#g5)" filter="url(#shadow)"/>
-  <text x="60" y="75" font-size="11" fill="#fff" opacity="0.8">LAYER 5</text>
-  <text x="60" y="95" font-size="14" font-weight="600" fill="#fff">Vertical Workflows &amp; Blueprints</text>
-  <text x="400" y="95" font-size="12" fill="#fff" opacity="0.9" text-anchor="middle">DSX · Isaac Sim / Lab · Kit-CAE · Physics Digital Twins</text>
-  <rect x="40" y="120" width="720" height="60" rx="8" fill="url(#g4)" filter="url(#shadow)"/>
-  <text x="60" y="145" font-size="11" fill="#fff" opacity="0.8">LAYER 4</text>
-  <text x="60" y="165" font-size="14" font-weight="600" fill="#fff">Delivery &amp; Orchestration</text>
-  <text x="400" y="165" font-size="12" fill="#fff" opacity="0.9" text-anchor="middle">App Streaming · WebRTC · Containers · Helm</text>
-  <rect x="40" y="190" width="720" height="60" rx="8" fill="url(#g3)" filter="url(#shadow)"/>
-  <text x="60" y="215" font-size="11" fill="#fff" opacity="0.8">LAYER 3</text>
-  <text x="60" y="235" font-size="14" font-weight="600" fill="#fff">Runtime &amp; Application Construction</text>
-  <text x="400" y="235" font-size="12" fill="#fff" opacity="0.9" text-anchor="middle">Kit SDK · Omniverse Libraries · Extensions · Headless Services</text>
-  <rect x="40" y="260" width="720" height="60" rx="8" fill="url(#g2)" filter="url(#shadow)"/>
-  <text x="60" y="285" font-size="11" fill="#fff" opacity="0.8">LAYER 2</text>
-  <text x="60" y="305" font-size="14" font-weight="600" fill="#fff">Acceleration &amp; Simulation</text>
-  <text x="400" y="305" font-size="12" fill="#fff" opacity="0.9" text-anchor="middle">Warp · PhysX · RTX · CUDA-X · Newton · Domain Solvers</text>
-  <rect x="40" y="330" width="720" height="60" rx="8" fill="url(#g1)" filter="url(#shadow)"/>
-  <text x="60" y="355" font-size="11" fill="#fff" opacity="0.8">LAYER 1</text>
-  <text x="60" y="375" font-size="14" font-weight="600" fill="#fff">Interoperability &amp; Semantics</text>
-  <text x="400" y="375" font-size="12" fill="#fff" opacity="0.9" text-anchor="middle">OpenUSD · Exchange SDK · SimReady Assets &amp; Schemas · AOUSD</text>
-  <line x1="770" y1="345" x2="770" y2="95" stroke="#333" stroke-width="2" stroke-dasharray="6,4"/>
-  <polygon points="770,90 766,100 774,100" fill="#333"/>
-  <polygon points="770,350 766,340 774,340" fill="#333"/>
-  <text x="780" y="220" font-size="10" fill="#555" writing-mode="tb" text-anchor="middle">OpenUSD Interoperability Spine</text>
-  <text x="400" y="412" text-anchor="middle" font-size="10" fill="#999">Based on "From OpenUSD to DSX" architecture analysis · github.com/tsubasakong</text>
+
+  <!-- Title -->
+  <text x="370" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#333">NVIDIA Physical-Simulation Infrastructure</text>
+  <text x="370" y="50" text-anchor="middle" font-size="13" fill="#666">Layered Architecture</text>
+
+  <!-- Layer 5 -->
+  <rect x="40" y="70" width="680" height="78" rx="8" fill="url(#g5)"/>
+  <text x="60" y="92" font-size="10" fill="#fff" opacity="0.7" font-weight="600" letter-spacing="1">LAYER 5</text>
+  <text x="60" y="113" font-size="15" font-weight="700" fill="#fff">Vertical Workflows &amp; Blueprints</text>
+  <text x="60" y="135" font-size="12" fill="#fff" opacity="0.85">DSX  ·  Isaac Sim / Lab  ·  Kit-CAE  ·  Physics Digital Twins</text>
+
+  <!-- Layer 4 -->
+  <rect x="40" y="158" width="680" height="78" rx="8" fill="url(#g4)"/>
+  <text x="60" y="180" font-size="10" fill="#fff" opacity="0.7" font-weight="600" letter-spacing="1">LAYER 4</text>
+  <text x="60" y="201" font-size="15" font-weight="700" fill="#fff">Delivery &amp; Orchestration</text>
+  <text x="60" y="223" font-size="12" fill="#fff" opacity="0.85">App Streaming  ·  WebRTC  ·  Containers  ·  Helm  ·  OSMO</text>
+
+  <!-- Layer 3 -->
+  <rect x="40" y="246" width="680" height="78" rx="8" fill="url(#g3)"/>
+  <text x="60" y="268" font-size="10" fill="#fff" opacity="0.7" font-weight="600" letter-spacing="1">LAYER 3</text>
+  <text x="60" y="289" font-size="15" font-weight="700" fill="#fff">Runtime &amp; Application Construction</text>
+  <text x="60" y="311" font-size="12" fill="#fff" opacity="0.85">Kit SDK  ·  Omniverse Libraries  ·  Extensions  ·  Headless Services</text>
+
+  <!-- Layer 2 -->
+  <rect x="40" y="334" width="680" height="78" rx="8" fill="url(#g2)"/>
+  <text x="60" y="356" font-size="10" fill="#fff" opacity="0.7" font-weight="600" letter-spacing="1">LAYER 2</text>
+  <text x="60" y="377" font-size="15" font-weight="700" fill="#fff">Acceleration &amp; Simulation</text>
+  <text x="60" y="399" font-size="12" fill="#fff" opacity="0.85">Warp  ·  PhysX  ·  RTX  ·  CUDA-X  ·  Newton  ·  Domain Solvers</text>
+
+  <!-- Layer 1 -->
+  <rect x="40" y="422" width="680" height="78" rx="8" fill="url(#g1)"/>
+  <text x="60" y="444" font-size="10" fill="#fff" opacity="0.7" font-weight="600" letter-spacing="1">LAYER 1</text>
+  <text x="60" y="465" font-size="15" font-weight="700" fill="#fff">Interoperability &amp; Semantics</text>
+  <text x="60" y="487" font-size="12" fill="#fff" opacity="0.85">OpenUSD  ·  Exchange SDK  ·  SimReady Assets &amp; Schemas  ·  AOUSD</text>
+
+  <!-- Spine annotation -->
+  <line x1="740" y1="485" x2="740" y2="105" stroke="#555" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <polygon points="740,100 737,108 743,108" fill="#555"/>
+  <polygon points="740,490 737,482 743,482" fill="#555"/>
+  <text x="755" y="300" font-size="10" fill="#777" writing-mode="tb" text-anchor="middle">OpenUSD Spine</text>
+
+  <!-- Footer -->
+  <text x="400" y="522" text-anchor="middle" font-size="10" fill="#999">github.com/tsubasakong/awesome-nvidia-physical-simulation</text>
 </svg>
