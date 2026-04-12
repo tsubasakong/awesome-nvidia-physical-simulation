@@ -1,0 +1,49 @@
+name: "Paper Contribution"
+description: Propose a contribution to the working paper
+title: "[Paper] Contribution: "
+labels: ["paper", "co-author"]
+body:
+  - type: dropdown
+    id: contribution-type
+    attributes:
+      label: Contribution Type
+      options:
+        - "Co-author: Write a new section"
+        - "Co-author: Expand an existing section with domain depth"
+        - "Co-author: Add a new case study"
+        - "Reviewer: Technical review of the draft"
+        - "Data: Contribute benchmarks or evidence"
+        - "Other"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Topic Area
+      options:
+        - "OpenUSD standards and AOUSD governance"
+        - "DSX deployment and production experience"
+        - "Robotics (Isaac Sim / Lab / OSMO)"
+        - "CAE / CFD digital twins and PhysicsNeMo"
+        - "Newton and Warp (differentiable simulation)"
+        - "Competitor / alternative analysis"
+        - "Industry adoption patterns"
+        - "App Streaming and browser delivery"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What You Can Contribute
+      description: Describe what you would bring to the paper and any relevant background.
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: Your Background (optional)
+      description: Help us understand your perspective.
+      placeholder: "e.g., Robotics engineer at X, PhD in Y, contributor to Z"
+    validations:
+      required: false
