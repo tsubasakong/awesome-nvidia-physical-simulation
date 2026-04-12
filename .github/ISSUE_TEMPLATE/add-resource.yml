@@ -1,0 +1,56 @@
+name: "Add Resource"
+description: Suggest a new resource to add to the list
+title: "[Add]: "
+labels: ["new-resource"]
+body:
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Stack Layer
+      options:
+        - "Layer 1: Interoperability and Semantics (OpenUSD, SimReady)"
+        - "Layer 2: Acceleration and Simulation (Warp, PhysX, RTX, Newton)"
+        - "Layer 3: Runtime and App Construction (Kit SDK, Libraries)"
+        - "Layer 4: Delivery and Orchestration (Streaming, Containers)"
+        - "Layer 5: Vertical Workflows and Blueprints (DSX, Robotics, CAE)"
+        - "Cross-Cutting (Differentiable Sim, Capture-to-Sim, Agentic)"
+        - "Community Projects"
+        - "Not sure"
+    validations:
+      required: true
+  - type: input
+    id: resource-name
+    attributes:
+      label: Resource Name
+      placeholder: "e.g., My OpenUSD Converter Tool"
+    validations:
+      required: true
+  - type: input
+    id: resource-url
+    attributes:
+      label: URL
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: One sentence about what this resource is and why it matters.
+    validations:
+      required: true
+  - type: dropdown
+    id: resource-type
+    attributes:
+      label: Resource Type
+      options:
+        - Official documentation
+        - Open-source project
+        - Tutorial or Guide
+        - Research paper
+        - Blog post or Article
+        - Video or Talk
+        - Commercial product
+        - Other
+    validations:
+      required: true
