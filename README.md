@@ -79,14 +79,14 @@ OpenUSD is not a file format — it's the shared scene and composition substrate
 
 ### OpenUSD Exchange SDK
 
-- [Exchange SDK Documentation](https://docs.omniverse.nvidia.com/exchange/) — Tools for ingest and interchange across upstream design tools (CAD, DCC, etc.)
-- [Connect Sample](https://github.com/NVIDIA-Omniverse/connect-sample) — Reference code for building OpenUSD connectors
+- [Exchange SDK Documentation](https://docs.omniverse.nvidia.com/usd/code-docs/usd-exchange-sdk/latest/index.html) — Tools for ingest and interchange across upstream design tools (CAD, DCC, etc.)
+- [Connect Samples](https://github.com/NVIDIA-Omniverse/connect-samples) — Reference code for building OpenUSD connectors
 
 ### SimReady Assets & Schemas
 
 - [SimReady Overview](https://docs.omniverse.nvidia.com/simready/latest/index.html) — OpenUSD-based building blocks with metadata, semantics, sensor attributes, and physical properties
-- [SimReady Asset Specification](https://docs.omniverse.nvidia.com/simready/latest/specification.html) — Technical specification for simulation-ready assets
-- [SimReady Explorer](https://docs.omniverse.nvidia.com/simready/latest/explorer.html) — Browse and discover SimReady assets
+- [SimReady Asset Specification](https://docs.omniverse.nvidia.com/simready/latest/overview/simready-spec.html) — Technical specification for simulation-ready assets
+- [SimReady Explorer](https://docs.omniverse.nvidia.com/extensions/latest/ext_core/ext_browser-extensions/simready-explorer.html) — Browse and discover SimReady assets
 
 ### Alliance for OpenUSD (AOUSD)
 
@@ -113,12 +113,12 @@ GPU-native simulation substrate: engines that compute physics, rendering, and do
 
 ### RTX & Rendering
 
-- [RTX Renderer Documentation](https://docs.omniverse.nvidia.com/rtx/) — Real-time and path-traced rendering in the Omniverse stack
+- [RTX Renderer Documentation](https://docs.omniverse.nvidia.com/materials-and-rendering/latest/rtx-renderer.html) — Real-time and path-traced rendering in the Omniverse stack
 
 ### Newton
 
 - [Newton GitHub](https://github.com/newton-physics/newton) — GPU-accelerated physics engine built on Warp, targeting roboticists and simulation researchers. Extends Warp's warp.sim module and integrates MuJoCo Warp
-- [Newton Developer Page](https://developer.nvidia.com/newton) — Official NVIDIA page
+- [Newton Developer Page](https://developer.nvidia.com/newton-physics) — Official NVIDIA page
 
 ### PhysicsNeMo
 
@@ -149,7 +149,7 @@ The developer-facing layer for building applications and headless services.
 
 ### Extensions
 
-- [Extension Registry](https://docs.omniverse.nvidia.com/extensions/) — Discover and build Kit extensions
+- [Extensions Documentation](https://docs.omniverse.nvidia.com/extensions/latest/index.html) — Discover and build Kit extensions
 
 ---
 
@@ -163,7 +163,7 @@ How simulation applications reach users — from GPU servers to browsers.
 
 ### Containerization & Helm
 
-- [Omniverse Container Deployment](https://docs.omniverse.nvidia.com/deploy/) — Container and Helm-based deployment for production workloads
+- [Omniverse Container Deployment](https://docs.omniverse.nvidia.com/ovas/latest/deployments/index.html) — Container and Helm-based deployment for production workloads
 
 ### Orchestration
 
@@ -199,7 +199,7 @@ NVIDIA Blueprints package the stack into reusable, domain-oriented workflows.
 
 ### Other NVIDIA Blueprints
 
-- [NVIDIA Blueprints Overview](https://blogs.nvidia.com/blog/nim-agent-blueprints/) — From NIM Agent Blueprints to the current Blueprints umbrella
+- [NVIDIA Blueprints Overview](https://blogs.nvidia.com/blog/nim-agent-blueprints/) — From NIM Agent Blueprints to the current Blueprints umbrella (historical entry; a more current Blueprints landing page may supersede this)
 - *Contributions welcome — see [Contributing](#contributing)*
 
 ---
