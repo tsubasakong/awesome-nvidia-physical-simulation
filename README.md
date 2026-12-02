@@ -250,6 +250,7 @@ NVIDIA Blueprints package the stack into reusable, domain-oriented workflows.
 - [Awesome-Physical-Engineering-AI](https://github.com/010zx00x1/Awesome-Physical-Engineering-AI) — AI tools for hardware engineering, CAD, simulation, and manufacturing
 - [awesome-robotics-libraries](https://github.com/jslee02/awesome-robotics-libraries) — Comprehensive list of robotics simulators and libraries
 - [Awesome-Physics-aware-Generation](https://github.com/BestJunYu/Awesome-Physics-aware-Generation) — Physics-aware generative modeling papers
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — Bilingual robotics resource guide with entries for Isaac Sim, Isaac Lab, and other simulation and robot-learning tools
 
 ### OpenUSD Tools & Converters
 
